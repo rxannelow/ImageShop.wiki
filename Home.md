@@ -1,0 +1,8 @@
+Welcome to the ImageShop wiki!
+
+Here are a few screenshots of the interface of ImageShop. 
+
+![](https://raw.githubusercontent.com/rxannelow/ImageShop/master/HomePage.png)
+
+
+https://raw.githubusercontent.com/rxannelow/ImageShop/master/EditingPage1.png
